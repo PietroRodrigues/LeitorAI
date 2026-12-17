@@ -1,0 +1,12 @@
+{
+  "padrao": "pf_dora",
+  "vozes": {
+    "pf_dora": {
+      "motor": "kokoro",
+      "rotulo": "Kokoro pf_dora (feminina, pt-BR)",
+      "idioma": "pt-br",
+      "velocidade": 1.1,
+      "volume": 1.0
+    }
+  }
+}

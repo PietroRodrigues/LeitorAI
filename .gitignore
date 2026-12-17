@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+.venv/
+.venv310/
+venv/
+ENV/
+
+# Build / empacotamento
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Caches / testes / lint
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Projeto (arquivos locais/gerados)
+_backup/
+kokoro/
+*.wav
+*.mp3
+
+# Arquivos temporários locais
+*.tmp
+*.log
